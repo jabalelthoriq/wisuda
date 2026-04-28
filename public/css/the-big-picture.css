@@ -1,0 +1,169 @@
+/*!
+ * Start Bootstrap - The Big Picture (https://startbootstrap.com/template-overviews/the-big-picture)
+ * Copyright 2013-2019 Start Bootstrap
+ * Licensed under MIT (https://github.com/BlackrockDigital/startbootstrap-the-big-picture/blob/master/LICENSE)
+ */
+body {
+	/* background: url('../img/nopic.jpg') no-repeat center center fixed; */
+	-webkit-background-size: cover;
+	-moz-background-size: cover;
+	background-size: cover;
+	-o-background-size: cover;
+    overflow: hidden;
+}
+a:hover { text-decoration: none; }
+section {
+	width: 100vw;
+	height: 100vh;
+}
+i.fa { font-size: 20pt }
+.video { width: 100%; }
+.standby { height: 100vh; margin-left: -197px; }
+#wisudawan {
+	background: url('../img/yudisi-bg.jpg') no-repeat center center;
+	background-size: cover;
+}
+
+#wisudawan img { height: 360px; }
+
+.carousel-item img.photo {
+    position: absolute;
+    bottom: 0px;
+    left: 175px;
+}
+
+.carousel-item img.kajur {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.carousel-indicators {
+    top: unset;
+    bottom: 250px;
+    left: unset;
+    right: 15px;
+    margin-right: 0;
+    margin-left: 15px;
+}
+
+.carousel-indicators li {
+    width: 10px;
+    height: 10px;
+    background-color: #666;
+}
+
+.carousel-indicators .active {
+    opacity: .5 !important;
+}
+
+.carousel-fade .carousel-item {
+ opacity: 0;
+ transition-duration: .6s;
+ transition-property: opacity;
+}
+
+.carousel-fade  .carousel-item.active,
+.carousel-fade  .carousel-item-next.carousel-item-left,
+.carousel-fade  .carousel-item-prev.carousel-item-right {
+  opacity: 1;
+}
+
+.carousel-fade .active.carousel-item-left,
+.carousel-fade  .active.carousel-item-right {
+ opacity: 0;
+}
+
+.carousel-fade  .carousel-item-next,
+.carousel-fade .carousel-item-prev,
+.carousel-fade .carousel-item.active,
+.carousel-fade .active.carousel-item-left,
+.carousel-fade  .active.carousel-item-prev {
+ transform: translateX(0);
+ transform: translate3d(0, 0, 0);
+}
+
+.carousel-caption {
+    top:auto;
+    width:auto;
+    right: 0;
+    bottom: 0 !important;
+    left: 0;
+    padding:20px;
+    background:rgba(255,255,255,0);
+    height:auto;
+    text-align: center;
+}
+
+.carousel-caption-left {
+    top:auto;
+    width:auto;
+    right:auto;
+    bottom:15%;
+    left:100px;
+    padding:20px;
+    background:rgba(200,200,200,0.3);
+    height:auto;
+    max-width:50%;
+    text-align: left;
+    border-radius: 10px;
+}
+
+.carousel-caption-right {
+    top:auto;
+    width:auto;
+    right:100px;
+    bottom:15%;
+    left:auto;
+    padding:20px;
+    background:rgba(200,200,200,0.3);
+    height:auto;
+    max-width:50%;
+    text-align: right;
+    border-radius: 10px;
+}
+
+.carousel-caption h3 {
+    font-size: 50px;
+    text-shadow: 2px 2px 5px #fff;
+}
+
+.wisudawan .carousel-caption h3 {
+    font-size: 50px;
+    text-shadow: 2px 2px 5px #fff;
+}
+
+.terbaik h3 {
+    font-size: 50px;
+    text-shadow: 2px 2px 5px #fff !important;
+}
+
+.carousel-caption h4 {
+    font-size: 30px;
+    text-shadow: 2px 2px 5px #fff;
+}
+
+.carousel-caption p {
+    font-size: 30px;
+}
+
+.carousel-control-prev { opacity: 0.2 }
+.carousel-control-next { opacity: 0.2 }
+.fill {
+	width: 100vw;
+	height: 100vh;
+	background-size: cover;
+}
+.text-danger {
+    color: #720000 !important;
+}
+.text-black {
+    color: #000000 !important;
+}
+.bebas-neue-regular {
+    font-family: "Bebas Neue", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    letter-spacing: 3px
+}
